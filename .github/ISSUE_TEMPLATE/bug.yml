@@ -1,0 +1,23 @@
+name: 问题反馈
+description: 反馈软件打不开、生成失败、下载异常等问题。
+body:
+  - type: markdown
+    attributes:
+      value: 反馈会公开显示。请勿发布 API 密钥、账号信息或私人图片。截图里的敏感内容请先打码。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 发生了什么？
+      description: 请写一下哪个功能出了问题、实际发生了什么，以及你原本希望发生什么。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎么遇到的？（选填）
+      description: 如果记得，请写一下打开了哪个页面、点了什么按钮。这是第一次发生，还是每次都这样？
+  - type: textarea
+    id: details
+    attributes:
+      label: 版本、报错或截图（选填）
+      description: 知道软件版本就填上。有报错的话，可以贴报错文字或打码后的截图。

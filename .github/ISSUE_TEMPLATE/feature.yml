@@ -1,0 +1,13 @@
+name: 功能建议
+description: 建议增加新功能，或把现有操作做得更方便。
+body:
+  - type: markdown
+    attributes:
+      value: 建议会公开显示。请勿发布 API 密钥、账号信息或私人图片。截图里的敏感内容请先打码。
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 你希望怎么改？
+      description: 请说说你想做什么、现在遇到了什么不方便，以及软件怎样改会更好用。
+    validations:
+      required: true
