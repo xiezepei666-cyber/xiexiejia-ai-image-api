@@ -4,6 +4,8 @@
 
 准备一款衣服上新时，可以用服装主图和细节图做模特图、平铺图和商品详情页。从参考图到成图都能在工作台里查看，满意的图片可以收藏、导出，方便下次继续用。
 
+APIKL 的 **image-2.6 普通生图 0.01 元/张**，4K 分组另计。[注册 APIKL（邀请链接）](https://apikl.ai/register?aff=D59EZUTGA94R) · [查看分组价格](https://apikl.ai/model-plaza?ui_mode=embedded)
+
 [查看使用指南](docs/guide.md) · [反馈问题](https://github.com/xiezepei666-cyber/xiexiejia-ai-image-api/issues/new?template=bug.yml) · [建议功能](https://github.com/xiezepei666-cyber/xiexiejia-ai-image-api/issues/new?template=feature.yml)
 
 ## 可以做什么
