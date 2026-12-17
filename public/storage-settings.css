@@ -1,0 +1,15 @@
+.storage-dialog{width:min(610px,94vw)}
+.storage-section+.storage-section{border-top:1px solid var(--line);margin-top:22px;padding-top:22px}
+.storage-section label{display:flex;flex-direction:column;gap:8px}
+.storage-section .storage-actions{display:flex;align-items:center;gap:14px;margin-top:12px;flex-wrap:wrap}
+.storage-description{font-size:11px;line-height:1.8;color:var(--muted);margin:12px 0 0;overflow-wrap:anywhere}
+#storage-default-download,#storage-default-diagnostics,#toast-message{overflow-wrap:anywhere}
+#storage-data-status{color:var(--gold-dark)}
+.storage-dialog .settings-feedback{color:var(--muted)}
+.storage-dialog .settings-feedback.success{color:var(--green)}
+.storage-dialog .settings-feedback.error{color:var(--red)}
+.image-download-menu{min-width:174px;max-width:calc(100vw - 16px);padding:5px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px #30250f24;z-index:10000}
+.image-download-menu[hidden]{display:none}
+.image-download-menu button[role=menuitem]{display:block;width:100%;padding:10px 13px;border-radius:5px;text-align:left;font-size:12px;line-height:1.4;color:inherit;background:transparent;white-space:nowrap}
+.image-download-menu button[role=menuitem]:hover,.image-download-menu button[role=menuitem]:focus-visible{background:var(--gold-wash);color:var(--gold-dark);outline:none}
+@media(max-width:420px){.storage-dialog .settings-body{padding:20px}.storage-dialog .dialog-footer{padding:16px 20px}.storage-section+.storage-section{margin-top:18px;padding-top:18px}}
